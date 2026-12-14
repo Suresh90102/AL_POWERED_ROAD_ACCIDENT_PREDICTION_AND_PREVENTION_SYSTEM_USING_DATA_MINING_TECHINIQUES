@@ -1,67 +1,18 @@
-# ROADGUARD AI
+# 💫 About Me:
+I am kunchala suresh AI-powered Road Accident Prediction and Prevention System using Machine Learning and Data Mining techniques.<br>AI, Machine Learning, Python Programming, Data Science and Real-world innovative projects.<br>Machine Learning algorithms, Deep Learning, Python development, model training and real-time project implementation.<br>Python, Machine Learning, Deep Learning, Data Mining, Computer Vision and Data Structures.<br>Python Programming, AI & ML projects, Road Safety and Technology<br>I love exploring new technologies and turning innovative ideas into real-world solutions.
 
-Local-first road safety monitoring project, developed in phases for Windows simulation and Raspberry Pi 5 deployment.
 
-## Current status: integrated local DEMO MODE
+## 🌐 Socials:
+[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/suresh_.333__) 
 
-The Flask dashboard and FastAPI backend provide a shared, clearly labelled demo state for simulated sensors, driver status, risk scoring, road users, alerts, and event history. Driver monitoring uses the local webcam only after an explicit start action; its preview is blurred except for eye regions, and missing/multiple faces fail closed to a fully blurred preview. Validated ESP32 sensor ingestion and local drowsiness processing are available, but physical hardware, model accuracy, and production authentication remain unverified.
+# 💻 Tech Stack:
+![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54) ![AWS](https://img.shields.io/badge/AWS-%23FF9900.svg?style=for-the-badge&logo=amazon-aws&logoColor=white) ![Heroku](https://img.shields.io/badge/heroku-%23430098.svg?style=for-the-badge&logo=heroku&logoColor=white) ![Java](https://img.shields.io/badge/java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white) ![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![Angular.js](https://img.shields.io/badge/angular.js-%23E23237.svg?style=for-the-badge&logo=angularjs&logoColor=white) ![Django](https://img.shields.io/badge/django-%23092E20.svg?style=for-the-badge&logo=django&logoColor=white) ![Fastify](https://img.shields.io/badge/fastify-%23000000.svg?style=for-the-badge&logo=fastify&logoColor=white) ![Flask](https://img.shields.io/badge/flask-%23000.svg?style=for-the-badge&logo=flask&logoColor=white) ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white) ![Nodemon](https://img.shields.io/badge/NODEMON-%23323330.svg?style=for-the-badge&logo=nodemon&logoColor=%BBDEAD) ![Bootstrap](https://img.shields.io/badge/bootstrap-%238511FA.svg?style=for-the-badge&logo=bootstrap&logoColor=white) ![Nginx](https://img.shields.io/badge/nginx-%23009639.svg?style=for-the-badge&logo=nginx&logoColor=white) ![AmazonDynamoDB](https://img.shields.io/badge/Amazon%20DynamoDB-4053D6?style=for-the-badge&logo=Amazon%20DynamoDB&logoColor=white) ![MySQL](https://img.shields.io/badge/mysql-4479A1.svg?style=for-the-badge&logo=mysql&logoColor=white) ![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white) ![MicrosoftSQLServer](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white) ![Postgres](https://img.shields.io/badge/postgres-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white) ![Adobe](https://img.shields.io/badge/adobe-%23FF0000.svg?style=for-the-badge&logo=adobe&logoColor=white) ![Canva](https://img.shields.io/badge/Canva-%2300C4CC.svg?style=for-the-badge&logo=Canva&logoColor=white) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![NumPy](https://img.shields.io/badge/numpy-%23013243.svg?style=for-the-badge&logo=numpy&logoColor=white) ![Matplotlib](https://img.shields.io/badge/Matplotlib-%23ffffff.svg?style=for-the-badge&logo=Matplotlib&logoColor=black) ![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white) ![GitLab CI](https://img.shields.io/badge/gitlab%20CI-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitLab](https://img.shields.io/badge/gitlab-%23181717.svg?style=for-the-badge&logo=gitlab&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white) ![Mocha](https://img.shields.io/badge/-mocha-%238D6748?style=for-the-badge&logo=mocha&logoColor=white) ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white) ![Grafana](https://img.shields.io/badge/grafana-%23F46800.svg?style=for-the-badge&logo=grafana&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=Suresh90102&theme=dark&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=Suresh90102&theme=dark&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=Suresh90102&theme=dark&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-The landing page, dashboard, live monitoring, AI modules, sensor monitoring, risk estimate, driver monitoring, people and animal detection, alerts, analytics, historical logs, and sign-in placeholder are available. No cameras, ESP32, sensors, trained ROADGUARD models, authentication, or hardware outputs are connected or claimed to be working. Dashboard statuses are explicit development states, not measurements.
+---
+[![](https://komarev.com/ghpvc/?username=Suresh90102&icon=0&color=0)](https://visitcount.itsvg.in)
 
-## Run locally on Windows
-
-From the project directory in PowerShell:
-
-```powershell
-py -3.12 -m venv .venv
-.\.venv\Scripts\Activate.ps1
-python -m pip install -r requirements.txt
-Copy-Item .env.example .env
-python -m roadguard
-```
-
-The separate FastAPI backend is available on port 8001:
-
-```powershell
-python -m backend.main
-```
-
-Open <http://127.0.0.1:8001/health>. API documentation is available at
-<http://127.0.0.1:8001/docs>.
-
-Open <http://127.0.0.1:5000/dashboard>. Start the shared fictional data stream with **Start Simulation**; module pages have their own start/pause/resume/reset controls. The Driver Monitoring page asks for an explicit camera start and only serves an eyes-only filtered preview.
-
-To run the tests:
-
-```powershell
-python -m pytest backend/tests tests -q
-python -m unittest discover -s tests -v
-```
-
-`ROADGUARD_DEBUG` defaults to false. Keep debug mode disabled outside local development and set a unique `ROADGUARD_SECRET_KEY` before deployment. `ROADGUARD_DATABASE_PATH` can be set to change the SQLite file path.
-
-## Project phases
-
-1. **Foundation:** Flask factory, configuration, SQLite setup, base template, health check, and startup tests.
-2. **Frontend:** responsive pages, navigation, and local demo controls.
-3. **Backend and database:** SQLite, authentication API, and validated sensor endpoints.
-4. **Simulation and real time (current):** shared generated state and dashboard updates.
-5. **Hardware:** ESP32 firmware, Raspberry Pi integration, wiring, and safe outputs.
-6. **AI/ML:** separately testable modules, documented datasets, and explicit model status.
-7. **Risk and alerts:** centralized evidence fusion and alert priority.
-8. **Analytics:** historical filters and CSV reporting.
-9. **Integration:** end-to-end testing on simulation and available hardware.
-
-## Existing Django prototype
-
-The earlier prototype remains available separately with:
-
-```powershell
-python manage.py runserver
-```
-
-It uses the original Django settings and database, with a ROADGUARD-branded admin login and operations overview at `/admin/`. The authenticated overview shows available data-management links and honest disconnected/not-trained states. Create an administrator with `python manage.py createsuperuser`; no default credentials are provided. The ROADGUARD Flask app uses `python -m roadguard` and defaults to port 5000. Avoid running two development servers on the same port.
-
-## Hardware and model limitations
-
-Hardware operation requires the specified Raspberry Pi 5, ESP32, cameras, and sensors; hardware is not required for the current phase. Windows Security on some systems may block native scientific Python extension modules. Model training and inference are not part of this phase and must not be represented as available until the environment, model, and data have been verified.
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
